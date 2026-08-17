@@ -1,1 +1,9 @@
-spring.application.name=Session03
+spring:
+  application:
+    name: Session03
+  ai:
+    openai:
+      base-url: https://generativelanguage.googleapis.com/v1beta/openai/
+      api-key: api-key-cua-ban
+      chat:
+        model: gemini-flash-lite-latest
